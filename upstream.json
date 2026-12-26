@@ -1,0 +1,8 @@
+{
+  "module": "obs-multi-rtmp",
+  "version": "0.8.0.1",
+  "tier": "qt-ui",
+  "upstream_repo": "https://github.com/sorayuki/obs-multi-rtmp.git",
+  "upstream_commit": "cf733de",
+  "build_notes": "Clone upstream into ./src (or pass -DUPSTREAM_DIR=<path>) and build with Android NDK r30 + OBSAndroidPlugin SDK + Qt 6.12 Android kit."
+}
